@@ -1,0 +1,146 @@
+{
+  "parts": [
+    [
+      "Head | sculpted nose, cheeks and chin",
+      72000,
+      143360
+    ],
+    [
+      "Ear | tucked side",
+      12378,
+      24752
+    ],
+    [
+      "Parted bob | swept fringe",
+      40581,
+      81158
+    ],
+    [
+      "Bob | continuous crown to nape",
+      50786,
+      101568
+    ],
+    [
+      "Neck",
+      4920,
+      9600
+    ],
+    [
+      "Peacoat",
+      5880,
+      11520
+    ],
+    [
+      "Fold | underneath",
+      7076,
+      13920
+    ],
+    [
+      "Crisscross | front",
+      7076,
+      13920
+    ],
+    [
+      "Tucked scarf ends",
+      6624,
+      13056
+    ],
+    [
+      "Tucked scarf ends.001",
+      6624,
+      13056
+    ],
+    [
+      "Turned collar",
+      1512,
+      3024
+    ],
+    [
+      "Brow | L",
+      3880,
+      7680
+    ],
+    [
+      "Brow | R",
+      3880,
+      7680
+    ],
+    [
+      "Sclera | L",
+      4601,
+      8904
+    ],
+    [
+      "Iris | radial fibres | L",
+      19024,
+      37120
+    ],
+    [
+      "Pupil | L",
+      4200,
+      8120
+    ],
+    [
+      "Catchlight | L",
+      2088,
+      4032
+    ],
+    [
+      "Upper lash | L",
+      1430,
+      2580
+    ],
+    [
+      "Lower lid | L",
+      833,
+      1416
+    ],
+    [
+      "Sclera | R",
+      4601,
+      8904
+    ],
+    [
+      "Iris | radial fibres | R",
+      19024,
+      37120
+    ],
+    [
+      "Pupil | R",
+      4200,
+      8120
+    ],
+    [
+      "Catchlight | R",
+      2088,
+      4032
+    ],
+    [
+      "Upper lash | R",
+      1430,
+      2580
+    ],
+    [
+      "Lower lid | R",
+      833,
+      1416
+    ],
+    [
+      "Lower lip",
+      9805,
+      19008
+    ],
+    [
+      "Upper lip | cupid bow",
+      9805,
+      19008
+    ],
+    [
+      "Mouth | fine separation",
+      1296,
+      2288
+    ]
+  ],
+  "visible_vertices": 308475,
+  "triangles": 608942
+}

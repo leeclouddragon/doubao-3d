@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>豆包 3D · V14 非官方角色习作</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f2ed;color:#262322;font:15px system-ui,sans-serif}main{width:min(1040px,94vw);margin:0 auto;text-align:center;padding:22px 0}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}h1{font-size:20px;margin:0}small,footer{color:#796d66;font-size:13px}a{color:inherit}header a{color:white;background:#ac281c;border-radius:30px;padding:10px 18px;text-decoration:none}
+#spin{background:radial-gradient(ellipse,#fff,#e8e3dc);border-radius:20px;margin:18px 0;overflow:hidden}
+canvas{width:min(100%,94svh);display:block;margin:auto;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+button{font:inherit;background:#fff;color:inherit;border:0;border-radius:24px;padding:10px 19px;cursor:pointer}button[aria-pressed=true]{background:#292322;color:white}
+footer{border-top:1px solid #ddd4cb;margin-top:24px;padding:16px 0;text-align:left}p{font-size:13px;color:#756b64}
+</style>
+<main>
+<header><h1>豆包 3D <small>V14　非官方习作</small></h1>
+<a href="https://github.com/leeclouddragon/doubao-3d/releases/download/v14.0.0/doubao-v14.blend">下载 Blender 模型 ↓</a></header>
+<div id="spin"><canvas id="mesh" tabindex="0" width="1600" height="1200" aria-label="方向键调整模型角度"></canvas><div id="loading">正在加载三维网格…</div></div>
+<div id="material"><button>彩色</button> <button>灰模</button> <button>线框</button> <button>复位</button></div>
+<p>拖动旋转 · 滚轮缩放 · 方向键微调</p>
+<footer><span>网页预览简化了材质和绒毛，完整效果见 <a href="portrait.jpg">Blender 渲染图</a>。</span><a href="https://github.com/leeclouddragon/doubao-3d">GitHub 源文件 ↗</a></footer>
+</main><script src="orbit.js"></script>
+</html>
